@@ -1,3 +1,8 @@
+# Code to accompany the paper: ”The resilience of cancer signaling networks: why targeted monotherapies often fall short” #
+
+DOI: 10.1038/s41540-026-00880-3
+
+
 # BioSiganLen package:
 
 # 1. Installation #
